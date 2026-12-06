@@ -4,6 +4,8 @@
 
 [![📖 Manual](https://img.shields.io/badge/%F0%9F%93%96_Manual-00c8ff?style=for-the-badge)](https://raggen7.github.io/amsmonitor_manual.html)
 
+![Raggen7 Ams Monitor, screenshot 1](bilder/rutenett.webp)
+
 🇳🇴 Norsk · 🇬🇧 [English below](#english)
 
 Se strømforbruket ditt live, og hva det koster.
