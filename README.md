@@ -1,6 +1,6 @@
 # Raggen7 Ams Monitor
 
-**[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Ams_Monitor/releases/latest)** · v1.36.1
+**[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Ams_Monitor/releases/latest)** · v1.37.1
 
 [![▶ Video](https://img.shields.io/badge/%E2%96%B6_Video-ff0000?style=for-the-badge)](https://raggen7.github.io/video/amsmonitor.mp4)
 
