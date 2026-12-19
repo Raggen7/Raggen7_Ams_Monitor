@@ -1,6 +1,6 @@
 # Raggen7 Ams Monitor
 
-**[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Ams_Monitor/releases/latest)** · v1.43.0
+**[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Ams_Monitor/releases/latest)** · v1.44.0
 
 [![▶ Video](https://img.shields.io/badge/%E2%96%B6_Video-ff0000?style=for-the-badge)](https://raggen7.github.io/video/amsmonitor.mp4)
 
@@ -19,7 +19,7 @@ Programmet leser strømmåleren din på hjemmenettverket og viser forbruket akku
 - kWh og kostnad per dag, uke og måned, med spotpris og nettleie
 - Prognose for måneden og standby-forbruk
 - Finner effekthopp og lar deg gi enhetene navn
-- Varsel ved for høyt forbruk, og rapport som PDF
+- Varsel ved for høyt forbruk, og rapport satt opp som regningen (utskrift og PDF)
 
 ### 👉 [Last ned og test Raggen7 Ams Monitor](https://github.com/Raggen7/Raggen7_Ams_Monitor/releases/latest)
 Prøv det på din egen PC.
@@ -50,7 +50,7 @@ The program reads your power meter on the home network and shows your usage righ
 - kWh and cost per day, week and month, with spot price and grid fees
 - Monthly forecast and standby usage
 - Detects power jumps and lets you name the devices
-- Alert on high usage, and report as PDF
+- Alert on high usage, and a report laid out like the bill (print and PDF)
 
 ### 👉 [Download and try Raggen7 Ams Monitor](https://github.com/Raggen7/Raggen7_Ams_Monitor/releases/latest)
 Try it on your own PC.
