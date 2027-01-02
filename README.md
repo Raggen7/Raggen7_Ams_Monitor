@@ -1,6 +1,6 @@
 # Raggen7 Ams Monitor
 
-**[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Ams_Monitor/releases/latest)** · v1.47.0
+**[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Ams_Monitor/releases/latest)** · v1.50.0
 
 [![▶ Video](https://img.shields.io/badge/%E2%96%B6_Video-ff0000?style=for-the-badge)](https://raggen7.github.io/video/amsmonitor.mp4)
 
@@ -15,6 +15,7 @@ Se strømforbruket ditt live, og hva det koster.
 Programmet leser strømmåleren din på hjemmenettverket og viser forbruket akkurat nå, med kurve du kan zoome og bla i. Alle målinger lagres, så du kan se kWh og kostnad per dag, uke og måned. Testet med HomeWizard P1. AMS Leser er også støttet, men ikke testet ennå: meld fra på e-post hvis noe ikke virker.
 ## Dette kan programmet
 - Live effekt, spenning og strøm per fase
+- Liten overvåker ved klokka som logger når programmet er lukket
 - Kurve med zoom og historikk
 - kWh og kostnad per dag, uke og måned, med spotpris og nettleie
 - Prognose for måneden og standby-forbruk
@@ -46,6 +47,7 @@ See your power use live, and what it costs.
 The program reads your power meter on the home network and shows your usage right now, with a curve you can zoom and scroll. All readings are saved, so you can see kWh and cost per day, week and month. Tested with HomeWizard P1. AMS Leser is also supported but not tested yet: please report problems by e-mail.
 ## What it does
 - Live power, voltage and current per phase
+- Small logger by the clock that keeps logging when the program is closed
 - Curve with zoom and history
 - kWh and cost per day, week and month, with spot price and grid fees
 - Monthly forecast and standby usage
